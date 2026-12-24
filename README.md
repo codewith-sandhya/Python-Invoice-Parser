@@ -25,6 +25,7 @@ Python_Invoice_Parser/
 │   └── invalid_invoices.json
 │
 └── logs/
+```
 
 ## Technologies Used
 
@@ -70,3 +71,52 @@ The objective of this project is to develop a simple invoice processing system u
 ## Author
 
 Developed as a Python internship project to improve practical programming and problem-solving skills.
+
+
+
+## Task 02 – Invoice Validation
+
+### Project Description
+This task focuses on validating invoice records using Python.
+
+### Features
+- Checks required invoice fields.
+- Validates invoice date format.
+- Checks positive invoice quantities.
+- Validates unit price and tax rate.
+- Calculates subtotal, tax amount and total amount using Decimal.
+
+### Validation Testing
+Four test cases were created:
+1. Valid invoice.
+2. Invalid date format.
+3. Missing customer code.
+4. Zero quantity.
+
+### How to Run Task 02
+
+1. Open the project folder in VS Code.
+2. Open the terminal.
+3. Run the command:
+
+python validation.py
+
+4. The program displays the validation summary.
+
+### Test Results
+- Total Test Cases: 4
+- Valid: 1
+- Invalid: 3
+
+### Technologies Used
+- Python
+- CSV
+- Decimal
+- Datetime
+
+### Evidence
+
+The Evidence folder contains screenshots of:
+- Validation code.
+- Validation output.
+- Validation summary.
